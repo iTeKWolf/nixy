@@ -119,12 +119,14 @@ in {
     sudo.wheelNeedsPassword = false;
   };
 
-  services.logind.extraConfig = ''
+  #services.logind.extraConfig = ''
+  #  # don’t shutdown when power button is short-pressed
+  #  HandlePowerKey=ignore
+  #'';
+  services.logind.settings.Login = {
     # don’t shutdown when power button is short-pressed
-    HandlePowerKey=ignore
-  '';
-
-  
+    HandlePowerKey = "ignore";
+  };  
   #nix.gc = {
   #  automatic = true;
   #  dates = "daily"; # ou weekly, etc.
