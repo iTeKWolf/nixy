@@ -30,10 +30,10 @@
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    hyprspace = {
+    /*hyprspace = {
       url = "github:KZDKM/Hyprspace";
       inputs.hyprland.follows = "hyprland";
-    };
+    };*/
     search-nixos-api.url = "github:anotherhadi/search-nixos-api";
   };
 

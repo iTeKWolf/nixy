@@ -11,7 +11,7 @@ let
       Background = pkgs.fetchurl {
         url =
           "https://raw.githubusercontent.com/anotherhadi/nixy-wallpapers/refs/heads/main/wallpapers/studio.gif";
-        sha256 = "sha256-qySDskjmFYt+ncslpbz0BfXiWm4hmFf5GPWF2NlTVB8=";
+        sha256 = "sha256-ERZ4sAGhkaBM/tMBPfxeY5dF6xs61i9xXy1z/ovtJr8=";
       };
       HeaderTextColor = "#${foreground}";
       DateTextColor = "#${foreground}";
@@ -55,7 +55,7 @@ in {
       theme = "sddm-astronaut-theme";
       settings = {
         Wayland.SessionDir = "${
-            inputs.hyprland.packages."${pkgs.system}".hyprland
+            inputs.hyprland.packages."${pkgs.stdenv.hostPlatform.system}".hyprland
           }/share/wayland-sessions";
       };
     };

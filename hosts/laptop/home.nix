@@ -48,7 +48,7 @@
 
     packages = with pkgs; [
       # Apps
-      bitwarden # Password manager
+      #bitwarden # Password manager
       vlc # Video player
       blanket # White-noise app
       obsidian # Note taking app

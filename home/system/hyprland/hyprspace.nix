@@ -1,9 +1,9 @@
 # Hyprspace is a hyprland plugin that provides a workspaces overview (three-finger swipe up) and a workspace switcher (three-finger down).
 { inputs, pkgs, ... }: {
   wayland.windowManager.hyprland = {
-    plugins = [ inputs.hyprspace.packages.${pkgs.system}.Hyprspace ];
+    #plugins = [ inputs.hyprspace.packages.${pkgs.system}.Hyprspace ];
     settings = {
-      plugin = {
+      /*plugin = {
         overview = {
           centerAligned = true;
           hideTopLayers = true;
@@ -14,7 +14,7 @@
           drawActiveWorkspace = true;
           autoDrag = false;
         };
-      };
+      };*/
     };
   };
 }
