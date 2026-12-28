@@ -15,6 +15,7 @@
     # ../../server-modules/adguardhome.nix
     # ../../server-modules/hoarder.nix
     ../../server-modules/arr.nix
+    ../../server-modules/smartd.nix
     # ../../server-modules/mealie.nix
 
     # ../../server-modules/meilisearch.nix
