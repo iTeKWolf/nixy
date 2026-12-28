@@ -10,7 +10,7 @@
 
     ../../server-modules/ssh.nix
     ../../server-modules/firewall.nix
-    ../../server-modules/nextcloud.nix
+    # ../../server-modules/nextcloud.nix
     ../../server-modules/glance.nix
     ../../server-modules/adguardhome.nix
     ../../server-modules/hoarder.nix
