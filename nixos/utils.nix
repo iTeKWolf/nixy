@@ -64,7 +64,7 @@ in {
     dbus = {
       enable = true;
       implementation = "broker";
-      packages = with pkgs; [ gcr gnome-settings-daemon ];
+      packages = with pkgs; [ gcr_4 gnome-settings-daemon ];
     };
     gvfs.enable = true;
     upower.enable = true;
@@ -86,7 +86,6 @@ in {
   };
 
   environment.systemPackages = with pkgs; [
-    hyprland-qtutils
     fd
     bc
     gcc
@@ -119,8 +118,18 @@ in {
     sudo.wheelNeedsPassword = false;
   };
 
-  services.logind.extraConfig = ''
+  #services.logind.extraConfig = ''
+  #  # don’t shutdown when power button is short-pressed
+  #  HandlePowerKey=ignore
+  #'';
+  services.logind.settings.Login = {
     # don’t shutdown when power button is short-pressed
-    HandlePowerKey=ignore
-  '';
+    HandlePowerKey = "ignore";
+  };  
+  #nix.gc = {
+  #  automatic = true;
+  #  dates = "daily"; # ou weekly, etc.
+    # Conserver les générations plus récentes que 30 jours
+  #  options = "--delete-older-than 30d";
+  #};
 }

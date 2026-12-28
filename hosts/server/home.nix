@@ -8,7 +8,7 @@
     ./variables.nix
 
     # Programs
-    ../../home/programs/nvf
+    # ../../home/programs/nvf  # remplacé par neovim simple
     ../../home/programs/shell
     ../../home/programs/fetch
     ../../home/programs/git
@@ -23,6 +23,7 @@
     homeDirectory = "/home/" + config.var.username;
 
     packages = with pkgs; [
+      neovim
       # Dev
       go
       nodejs

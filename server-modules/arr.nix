@@ -30,20 +30,20 @@ in {
     stateDir = "/mnt/disque/data/.state/nixarr";
 
     vpn = {
-      enable = true;
+      enable = false; # Mullvad non renouvelé
       wgConf = config.sops.secrets.wireguard-mullvad.path;
     };
 
     jellyfin.enable = true;
-    jellyseerr.enable = true;
+    seerr.enable = true;
     prowlarr.enable = true;
     radarr.enable = true;
     sonarr.enable = true;
     bazarr.enable = true;
     transmission = {
-      enable = true;
+      enable = false;
       extraSettings = {trash-original-torrent-files = true;};
-      vpn.enable = true;
+      vpn.enable = false;
     };
     recyclarr = {
       enable = true;

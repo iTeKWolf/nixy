@@ -4,7 +4,6 @@
   ...
 }: {
   boot = {
-    bootspec.enable = true;
     loader = {
       efi.canTouchEfiVariables = true;
       systemd-boot = {
@@ -27,7 +26,6 @@
       "boot.shell_on_fail"
     ];
     consoleLogLevel = 0;
-    initrd.verbose = false;
 
     plymouth = {
       enable = true;

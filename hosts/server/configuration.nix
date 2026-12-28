@@ -15,6 +15,7 @@
     # ../../server-modules/adguardhome.nix
     # ../../server-modules/hoarder.nix
     ../../server-modules/arr.nix
+    ../../server-modules/fix-prowlarr.nix
     ../../server-modules/smartd.nix
     # ../../server-modules/mealie.nix
 
@@ -31,6 +32,8 @@
   ];
 
   home-manager.users."${config.var.username}" = import ./home.nix;
+  # Inutile sur un serveur sans écran
+  home-manager.sharedModules = [{stylix.targets.gnome.enable = false;}];
 
   # Don't touch this
   system.stateVersion = "24.05";
